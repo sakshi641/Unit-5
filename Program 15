@@ -1,0 +1,18 @@
+class Queue:
+def_init_(self):
+"""Initialize an empty queue.""""
+self.queue= deque()
+def enqueue(self, item):
+"""Add an item to the rear of the queue."""
+self.queue.append(item)
+print(f"Enqueued {item}.")
+def safe_dequeue(self):
+"""Safely remove the front item from the queue.""
+if not self.queue:
+
+print("Queue is empty, cannot dequeue.")
+return None
+return self.queue.popleft()
+def display(self):
+"""Display the current queue."""
+print("Current queue:", list(self.queue))
