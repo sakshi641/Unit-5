@@ -1,0 +1,13 @@
+# Writing to file
+write _file(filename,"Hello, this is the first line.\n")
+# Reading the file
+read_file(filename)
+# Appending to file
+append_file(filename,"This is an appended line.\n")
+# Reading after appending
+read_file(filename)
+if _name_=="__main_":
+main()
+output:
+Hello, this is the first line.
+This is an appended line.
