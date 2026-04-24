@@ -1,13 +1,19 @@
-# Writing to file
-write _file(filename,"Hello, this is the first line.\n")
-# Reading the file
-read_file(filename)
-# Appending to file
-append_file(filename,"This is an appended line.\n")
-# Reading after appending
-read_file(filename)
-if _name_=="__main_":
-main()
-output:
-Hello, this is the first line.
-This is an appended line.
+class Stack:
+def_init__(self):
+"""Initialize an empty stack."""
+self.stack =[]
+def push(self, item):
+"""Push an item onto the stack."""
+self.stack.append(item)
+print(f"Pushed {item} onto the stack.")
+def safe_pop(self):
+"""Safely pop an item from the stack."""
+if not self.stack:
+print("Stack is empty, nothing to pop.")
+return None
+return self.stack.pop()
+def display(self):
+"""Display the current stack."""
+print("Current stack:",self.stack)
+# Example usage
+if _name_=="_main_":
